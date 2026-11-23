@@ -175,7 +175,7 @@ I particularly enjoy projects where different parts of the stack have to work to
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com?user=JCbral04&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com/?user=JCbral04"
     width="800"
     alt="GitHub streak"
   />

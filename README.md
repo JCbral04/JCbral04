@@ -47,7 +47,7 @@
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=JCbral04&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com/?user=JCbral04&theme=tokyonight&hide_border=true "
     width="800"
     alt="GitHub streak"
   />
